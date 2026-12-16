@@ -1,4 +1,8 @@
 <!-- Generated from readme.yml by LukeNeedham/ci-workflows (docs/readme.md). Edit readme.yml, not this file. -->
+<p align="center">
+  <img src="app-icon.png" width="128" alt="MatthewPersonalWebsite icon">
+</p>
+
 # MatthewPersonalWebsite
 
 The personal website of Matthew J. Needham, architect.
